@@ -163,5 +163,4 @@ This is a lab simulation, not a production deployment.
 
 ## Author
 
-**Raja Umar Khattab**
-MS Computer Science candidate, Western Kentucky University
+
